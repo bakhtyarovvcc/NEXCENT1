@@ -1,0 +1,35 @@
+.company {
+    margin-top: 40px;
+  &__wrap {
+    @include d-flex(column, center, _, 20);
+
+
+  }
+
+  &__text-title {
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 36px;
+    line-height: 122%;
+    text-align: center;
+    color: var(--neutral-d-grey);
+  }
+
+  &__text-subtitle {
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 150%;
+    text-align: center;
+    color: var(--neutral-grey);
+  }
+
+  &__logos{
+    @include d-flex(row, center, space-between, 0);
+    width: 100%;
+
+    @include media(410){
+        flex-wrap: wrap;
+    }
+  }
+}

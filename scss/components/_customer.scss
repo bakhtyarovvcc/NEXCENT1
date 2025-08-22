@@ -1,0 +1,47 @@
+.customer {
+  background-color: var(--neutral-silver);
+  padding: 32px 0;
+  &__wrap {
+    @include d-flex(row, _, flex-end, 0);
+  }
+  &__text {
+    width: 60%;
+    @include d-flex(column, _, _, 10);
+  }
+
+  &__subtitle {
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 150%;
+    color: var(--neutral-grey);
+  }
+
+  &__name {
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 140%;
+    color: var(--brand-primary);
+  }
+
+  &__workplace {
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 150%;
+    color: var(--neutral-l-grey);
+  }
+
+  &__logos {
+    @include d-flex(row, center, space-between, 0);
+  }
+
+  &__logos-title {
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 140%;
+    color: var(--brand-primary);
+  }
+}

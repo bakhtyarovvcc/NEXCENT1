@@ -1,0 +1,75 @@
+.footer {
+  background-color: var(--neutral-black);
+  padding: 64px 0;
+  &__wrap {
+    @include d-flex(row, center, _, 170);
+    flex-wrap: wrap;
+  }
+
+  &__logo {
+    @include d-flex(column, _, _, 40);
+
+    @include media(1195){
+        width: calc(33.333% - 56px)
+    }
+  }
+
+  &__subtitle {
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 143%;
+    color: var(--neutral-silver);
+  }
+
+  &__card {
+    @include d-flex(column, _, _, 20);
+  }
+
+  &__nav-head {
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 140%;
+    color: var(--neutral-white);
+  }
+
+  &__nav-item {
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 143%;
+    color: var(--neutral-silver);
+  }
+
+  &__forms {
+    @include d-flex(column, _, _,24);
+    p {
+      font-family: var(--font-family);
+      font-weight: 600;
+      font-size: 20px;
+      line-height: 140%;
+      color: var(--neutral-white);
+    }
+
+    div {
+      background-color: #515c61;
+      input {
+        opacity: 0.2;
+        border-radius: 8px;
+        padding: 10px 12px;
+        font-family: var(--font-family);
+        font-weight: 400;
+        font-size: 14px;
+        line-height: 143%;
+        color: #d9dbe1;
+      }
+
+      button {
+        background-color: #515c61;
+      }
+    }
+  }
+
+
+}

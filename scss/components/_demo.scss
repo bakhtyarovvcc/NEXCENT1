@@ -1,0 +1,29 @@
+.demo {
+  background-color: var(--neutral-silver);
+  padding: 32px 0;
+  &__wrap {
+    @include d-flex(column, center, _, 20);
+  }
+
+  &__title {
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 64px;
+    line-height: 119%;
+    text-align: center;
+    color: var(--neutral-black);
+  }
+
+  &__button {
+    border-radius: 4px;
+    padding: 14px 32px;
+    height: 52px;
+    background-color: var(--brand-primary);
+    font-family: var(--font-family);
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 150%;
+    text-align: center;
+    color: var(--neutral-white);
+  }
+}

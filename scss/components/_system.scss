@@ -1,0 +1,77 @@
+.system {
+  margin-top: 40px;
+  &__wrap {
+    @include d-flex(column, center, _, 20);
+  }
+
+  &__text {
+    @include d-flex(column, center, _, 0);
+  }
+
+  &__text-title {
+    font-family: var(--font-family);
+    font-weight: 600;
+    font-size: 36px;
+    line-height: 122%;
+    text-align: center;
+    color: var(--neutral-d-grey);
+  }
+
+  &__text-subtitle {
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 150%;
+    text-align: center;
+    color: var(--neutral-grey);
+  }
+
+  &__card-title {
+    font-family: var(--font-family);
+    font-weight: 700;
+    font-size: 28px;
+    line-height: 129%;
+    text-align: center;
+    color: var(--neutral-d-grey);
+  }
+
+  &__cards {
+    @include d-flex(row, _, _, 80);
+    width: 100%;
+
+    @include media(970){
+        flex-wrap: wrap
+    }
+
+    @include media(570){
+        flex-direction: column;
+    }
+  }
+
+  &__card {
+    @include d-flex(column, center, _, 0);
+
+    box-shadow: 0 2px 4px 0 rgba(171, 190, 209, 0.2);
+    background-color: var(--neutral-white);
+    width: 299px;
+    border-radius: 8px;
+
+    @include media(970){
+        width: calc(50% - 40px);
+    }
+
+    @include media(570){
+        width: 100%;
+    }
+    padding: 10px 0;
+  }
+
+  &__card-subtitle {
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 143%;
+    text-align: center;
+    color: var(--neutral-grey);
+  }
+}
